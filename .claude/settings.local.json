@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(pip3 install:*)",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('dicom_anon.py'\\).read\\(\\)\\); print\\('syntax OK'\\)\")",
+      "Bash(python3 dicom_anon.py --help)",
+      "Bash(python3 -c \"from dicomanonymizer import anonymize; help\\(anonymize\\)\")",
+      "Bash(python3 -c \"import dicomanonymizer; print\\(dir\\(dicomanonymizer\\)\\)\")",
+      "Bash(python3 -c \"from dicomanonymizer import initialize_actions; a=initialize_actions\\(\\); print\\(type\\(a\\), len\\(a\\)\\)\")"
+    ]
+  }
+}
